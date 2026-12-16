@@ -79,7 +79,7 @@ let menuData = [];
 
 window.menuData = menuData;
 
-const MENU_API_URL = "http://localhost:5000/api/menu";
+const MENU_API_URL = "https://velvet-tandoor-backend.onrender.com/api/menu";
 
 let currentMenuCategory = "starters";
 
@@ -127,7 +127,7 @@ function isAvailable(value) {
 
 /* =========================================================
    IMAGE PATH
-   ========================================================= */
+   ========================================================= 
 
 function getMenuImage(imagePath) {
 
@@ -148,6 +148,24 @@ function getMenuImage(imagePath) {
     return imagePath.startsWith("/")
         ? imagePath
         : "/" + imagePath;
+} */
+
+function getMenuImage(imagePath) {
+
+    if (!imagePath) {
+        return "https://velvet-tandoor-backend.onrender.com/images/menu-placeholder.png";
+    }
+
+    if (
+        imagePath.startsWith("http://") ||
+        imagePath.startsWith("https://")
+    ) {
+        return imagePath;
+    }
+
+    const fileName = imagePath.replace(/^\/?images\//, "");
+
+    return `https://velvet-tandoor-backend.onrender.com/images/${encodeURIComponent(fileName)}`;
 }
 /* =========================================================
    LOAD MENU FROM BACKEND
@@ -1810,7 +1828,7 @@ async function submitOrder(customer) {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/orders",
+            "https://velvet-tandoor-backend.onrender.com/api/orders",
             {
                 method: "POST",
                 headers: {

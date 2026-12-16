@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://velvet-tandoor-backend.onrender.com/api";
 
 const loginPage = document.getElementById("loginPage");
 const adminPanel = document.getElementById("adminPanel");
