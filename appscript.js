@@ -309,7 +309,7 @@ function renderMenu(category = "starters") {
             <div class="menu-card-image">
 
                 <img 
-                    src="${item.image}"
+                    src="${getMenuImage(item.image)}"
                     alt="${item.name}"
                     loading="lazy"
                     onerror="
@@ -1936,3 +1936,4 @@ document.getElementById("checkoutBtn")?.addEventListener("click", async function
     });
 
 });
+
