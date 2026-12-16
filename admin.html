@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velvet Tandoor | Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <!-- Admin Login -->
+  <div class="login-wrapper" id="loginPage">
+    <form class="login-card" id="loginForm">
+      <h1>Velvet <span>Tandoor</span></h1>
+      <p>Restaurant Admin Dashboard</p>
+
+      <label for="username">Username</label>
+      <input id="username" name="username"
+             autocomplete="username" required>
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password"
+             autocomplete="current-password" required>
+
+      <button type="submit" class="btn primary" id="loginButton">
+        Login
+      </button>
+      <p id="loginMessage" class="message" role="alert"></p>
+    </form>
+  </div>
+
+  <!-- Admin Dashboard -->
+  <div class="layout hidden" id="adminPanel">
+    <aside class="sidebar">
+      <h2>Velvet <span>Tandoor</span></h2>
+      <p class="sidebar-label">RESTAURANT MANAGEMENT</p>
+
+      <nav id="adminNavigation">
+        <button class="nav-link active" data-page="dashboard">Dashboard</button>
+        <button class="nav-link" data-page="menu">Menu Management</button>
+        <button class="nav-link" data-page="categories">Categories</button>
+        <button class="nav-link" data-page="orders">Orders</button>
+        <button class="nav-link" data-page="reservations">Bookings &amp; Reservations</button>
+        <button class="nav-link" data-page="customers">Customers</button>
+        <button class="nav-link" data-page="kitchen">Kitchen Board</button>
+        <button class="nav-link" data-page="offers">Offers &amp; Coupons</button>
+        <button class="nav-link" data-page="reviews">Reviews &amp; Feedback</button>
+        <button class="nav-link" data-page="inventory">Inventory</button>
+        <button class="nav-link" data-page="analytics">Sales &amp; Analytics</button>
+        <button class="nav-link" data-page="notifications">Notifications</button>
+        <button class="nav-link" data-page="settings">Settings</button>
+      </nav>
+
+      <button id="logoutButton" class="btn logout" type="button">
+        Logout
+      </button>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">VELVET TANDOOR / ADMIN</p>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="admin-badge">Administrator</div>
+      </header>
+
+      <!-- 1. Dashboard -->
+      <section id="dashboard" class="page active">
+        <div class="welcome-card">
+          <p>WELCOME TO VELVET TANDOOR</p>
+          <h2>Restaurant Overview</h2>
+          <p>Manage your food menu, orders, bookings and customers
+             from one place.</p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <p>Total Menu Items</p>
+            <h2 id="totalMenuItems">—</h2>
+            <span>Food and beverages</span>
+          </article>
+          <article class="stat-card">
+            <p>Customer Orders</p>
+            <h2 id="totalOrders">—</h2>
+            <span>Orders received</span>
+          </article>
+          <article class="stat-card">
+            <p>Reservations</p>
+            <h2 id="totalReservations">—</h2>
+            <span>Table bookings</span>
+          </article>
+          <article class="stat-card">
+            <p>Today's Sales</p>
+            <h2 id="todaySales">—</h2>
+            <span>Sales summary</span>
+          </article>
+        </div>
+
+        <div class="content-card">
+          <h3>Quick Actions</h3>
+          <div class="quick-actions">
+            <button class="btn primary" data-open="menu">Manage Menu</button>
+            <button class="btn secondary" data-open="orders">View Orders</button>
+            <button class="btn secondary" data-open="reservations">View Bookings</button>
+            <button class="btn secondary" data-open="kitchen">Open Kitchen Board</button>
+          </div>
+        </div>
+
+        <div class="content-card">
+          <h3>Recent Activity</h3>
+          <div id="recentActivity" class="data-area">
+            Activity will appear here when connected to the backend.
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Menu Management -->
+      <section id="menu" class="page">
+        <div class="content-card">
+          <h2>Menu Management</h2>
+          <p>Add food items, update prices, upload photos and manage availability.</p>
+          <div id="menuData" class="data-area">Menu items will appear here.</div>
+        </div>
+      </section>
+
+      <!-- 3. Categories -->
+      <section id="categories" class="page">
+        <div class="content-card">
+          <h2>Categories</h2>
+          <p>Manage food categories such as Starters, Main Course,
+             Biryani, Desserts and Beverages.</p>
+          <div id="categoriesData" class="data-area">
+            Food categories will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Orders -->
+      <section id="orders" class="page">
+        <div class="content-card">
+          <h2>Customer Orders</h2>
+          <p>View order details, items, quantities, totals and payment status.</p>
+          <div id="ordersData" class="data-area">Orders will appear here.</div>
+        </div>
+      </section>
+
+      <!-- 5. Bookings and Reservations -->
+      <section id="reservations" class="page">
+        <div class="content-card">
+          <h2>Bookings &amp; Reservations</h2>
+          <p>Manage table bookings, guest counts, reservation times
+             and booking status.</p>
+          <div id="reservationsData" class="data-area">
+            Reservations will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Customers -->
+      <section id="customers" class="page">
+        <div class="content-card">
+          <h2>Customers</h2>
+          <p>View customer contact details, order history and feedback.</p>
+          <div id="customersData" class="data-area">
+            Customer details will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Kitchen Board -->
+      <section id="kitchen" class="page">
+        <div class="content-card">
+          <h2>Kitchen Board</h2>
+          <p>Track incoming orders and their preparation status.</p>
+          <div id="kitchenData" class="data-area">
+            Kitchen orders will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Offers and Coupons -->
+      <section id="offers" class="page">
+        <div class="content-card">
+          <h2>Offers &amp; Coupons</h2>
+          <p>Manage discount codes, promotional offers and validity dates.</p>
+          <div id="offersData" class="data-area">
+            Offers and coupons will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Reviews and Feedback -->
+      <section id="reviews" class="page">
+        <div class="content-card">
+          <h2>Reviews &amp; Feedback</h2>
+          <p>Review customer ratings, comments and complaints.</p>
+          <div id="reviewsData" class="data-area">
+            Customer reviews will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. Inventory -->
+      <section id="inventory" class="page">
+        <div class="content-card">
+          <h2>Inventory</h2>
+          <p>Track ingredients, stock quantities and low-stock items.</p>
+          <div id="inventoryData" class="data-area">
+            Inventory information will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. Sales and Analytics -->
+      <section id="analytics" class="page">
+        <div class="content-card">
+          <h2>Sales &amp; Analytics</h2>
+          <p>Monitor revenue, order trends and best-selling food items.</p>
+          <div id="analyticsData" class="data-area">
+            Sales reports will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. Notifications -->
+      <section id="notifications" class="page">
+        <div class="content-card">
+          <h2>Notifications</h2>
+          <p>Review new order alerts, booking updates and stock warnings.</p>
+          <div id="notificationsData" class="data-area">
+            Notifications will appear here.
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. Settings -->
+      <section id="settings" class="page">
+        <div class="content-card">
+          <h2>Settings</h2>
+          <p>Restaurant details, operating hours and admin preferences.</p>
+          <div id="settingsData" class="data-area">
+            Restaurant settings will appear here.
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

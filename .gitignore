@@ -1,0 +1,13 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Postman files
+.postman/
+postman/
+
+# Logs and secrets
+*.log
+secrets/
+.git-old/

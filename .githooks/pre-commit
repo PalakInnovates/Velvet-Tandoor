@@ -1,0 +1,13 @@
+#!/bin/sh
+
+echo "Running Gitleaks security scan..."
+
+gitleaks git --pre-commit --redact --staged
+
+if [ $? -ne 0 ]; then
+    echo "❌ Secrets detected! Commit blocked."
+    exit 1
+fi
+
+echo "✅ No secrets found. Commit allowed."
+exit 0

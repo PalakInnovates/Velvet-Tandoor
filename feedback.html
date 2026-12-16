@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Share Your Experience | Velvet Tandoor</title>
+
+    <link rel="stylesheet" href="feedback.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="feedback-header">
+
+        <a href="index.html" class="brand">
+            <span>VELVET</span>
+            <strong>TANDOOR</strong>
+        </a>
+
+        <a href="index.html#reviews" class="back-home">
+            ← Back to Reviews
+        </a>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="feedback-page">
+
+        <div class="feedback-wrapper">
+
+
+            <!-- ================= LEFT SIDE ================= -->
+
+            <section class="feedback-intro">
+
+                <p class="eyebrow">
+                    YOUR EXPERIENCE MATTERS
+                </p>
+
+                <h1>
+                    Share Your
+                    <span>Experience</span>
+                </h1>
+
+                <p class="intro-description">
+                    We would love to hear about your experience
+                    at Velvet Tandoor. Your feedback helps us
+                    continue creating memorable dining experiences.
+                </p>
+
+
+                <!-- Decorative Line -->
+
+                <div class="gold-line"></div>
+
+
+                <!-- Quote -->
+
+                <blockquote>
+                    “Every plate tells a story. Every experience
+                    helps us make the next one even better.”
+                </blockquote>
+
+
+                <div class="restaurant-note">
+
+                    <span class="note-icon">✦</span>
+
+                    <div>
+                        <strong>Velvet Tandoor</strong>
+
+                        <p>
+                            North & South Indian Heritage
+                            meets European Sophistication.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ================= FORM ================= -->
+
+            <section class="feedback-card">
+
+                <div class="form-heading">
+
+                    <p class="form-eyebrow">
+                        LEAVE A REVIEW
+                    </p>
+
+                    <h2>
+                        Tell Us What You Think
+                    </h2>
+
+                    <p>
+                        Your honest feedback means a lot to us.
+                    </p>
+
+                </div>
+
+
+                <!-- FORM -->
+
+                <form id="feedbackForm">
+
+
+                    <!-- NAME -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Your Name
+                            <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                            <small>(Optional)</small>
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                        >
+
+                    </div>
+
+
+
+                    <!-- RATING -->
+
+                    <div class="form-group">
+
+                        <label>
+                            How was your experience?
+                            <span>*</span>
+                        </label>
+
+
+                        <div class="star-rating">
+
+                            <button
+                                type="button"
+                                data-rating="1"
+                                aria-label="1 star"
+                            >
+                                ★
+                            </button>
+
+                            <button
+                                type="button"
+                                data-rating="2"
+                                aria-label="2 stars"
+                            >
+                                ★
+                            </button>
+
+                            <button
+                                type="button"
+                                data-rating="3"
+                                aria-label="3 stars"
+                            >
+                                ★
+                            </button>
+
+                            <button
+                                type="button"
+                                data-rating="4"
+                                aria-label="4 stars"
+                            >
+                                ★
+                            </button>
+
+                            <button
+                                type="button"
+                                data-rating="5"
+                                aria-label="5 stars"
+                            >
+                                ★
+                            </button>
+
+                        </div>
+
+
+                        <input
+                            type="hidden"
+                            id="rating"
+                            name="rating"
+                            value="0"
+                        >
+
+
+                        <p
+                            class="rating-label"
+                            id="ratingLabel"
+                        >
+                            Select a rating
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- REVIEW -->
+
+                    <div class="form-group">
+
+                        <label for="review">
+                            Your Feedback
+                            <span>*</span>
+                        </label>
+
+                        <textarea
+                            id="review"
+                            name="review"
+                            rows="6"
+                            maxlength="500"
+                            placeholder="Tell us about your food, service, atmosphere, or overall experience..."
+                            required
+                        ></textarea>
+
+                        <div class="character-count">
+                            <span id="characterCount">0</span>/500
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- RECOMMEND -->
+
+                    <div class="form-group recommendation">
+
+                        <label>
+                            Would you recommend us?
+                        </label>
+
+                        <div class="recommend-options">
+
+                            <label class="recommend-option">
+
+                                <input
+                                    type="radio"
+                                    name="recommend"
+                                    value="Yes"
+                                >
+
+                                <span>Yes, definitely</span>
+
+                            </label>
+
+
+                            <label class="recommend-option">
+
+                                <input
+                                    type="radio"
+                                    name="recommend"
+                                    value="Maybe"
+                                >
+
+                                <span>Maybe</span>
+
+                            </label>
+
+
+                            <label class="recommend-option">
+
+                                <input
+                                    type="radio"
+                                    name="recommend"
+                                    value="No"
+                                >
+
+                                <span>Not at this time</span>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- SUBMIT -->
+
+                    <button
+                        type="submit"
+                        class="submit-feedback"
+                    >
+
+                        SUBMIT FEEDBACK
+
+                        <span>→</span>
+
+                    </button>
+
+
+                    <p class="privacy-note">
+                        Your feedback helps us improve our service
+                        and create better experiences.
+                    </p>
+
+                </form>
+
+
+
+                <!-- ================= SUCCESS ================= -->
+
+                <div
+                    class="feedback-success"
+                    id="feedbackSuccess"
+                >
+
+                    <div class="success-circle">
+                        ✓
+                    </div>
+
+                    <p class="success-eyebrow">
+                        FEEDBACK RECEIVED
+                    </p>
+
+                    <h2>
+                        Thank You
+                    </h2>
+
+                    <p>
+                        Thank you for sharing your experience
+                        with Velvet Tandoor. We truly appreciate
+                        your feedback.
+                    </p>
+
+                    <a
+                        href="index.html#reviews"
+                        class="return-btn"
+                    >
+                        VIEW REVIEWS
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="feedback-footer">
+
+        <p>
+            © 2026 Velvet Tandoor · Fitzrovia, London
+        </p>
+
+    </footer>
+
+
+    <script src="feedback.js"></script>
+
+</body>
+</html>

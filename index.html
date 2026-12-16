@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velvet Tandoor Food | Modern European & Indian Culinary Journey</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo"><span>Velvet Tandoor.</span></a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#private">Private Hire</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline" id="cartBtn">
+          <i class="fa-solid fa-utensils"></i> Cart (<span id="cartCount">0</span>)
+        </button>
+        <a href="#reserve" class="btn btn-primary">Book Now</a>
+        <button class="mobile-toggle" id="menuToggle">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+<section id="hero" class="hero-section">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+  
+    <span class="sub-title hero-subtitle">WELCOME TO VELVET TANDOOR</span>
+    <h1 class="hero-title">Celebrate <span>with us</span></h1>
+    <p class="hero-desc">An Authentic Culinary Journey Across North & South India</p>
+    
+    <div class="hero-buttons">
+      <a href="#reserve" class="btn btn-primary btn-lg">Reserve a Table</a>
+      <a href="#menu" class="btn btn-outline-gold btn-lg">View Our Menus &rarr;</a>
+    </div>
+
+  </div>
+
+  <!-- Bottom Feature Bar -->
+ <!-- Updated Bottom Feature Bar for North & South Fusion -->
+<div class="hero-features-bar">
+  <div class="feature-item">
+    <i class="fa-solid fa-fire-burner feature-icon"></i>
+    <div>
+      <h4>North Tandoori Grills</h4>
+      <p>Smoky Kebabs & Naans</p>
+    </div>
+  </div>
+  
+  <div class="feature-item">
+    <i class="fa-solid fa-pepper-hot feature-icon"></i>
+    <div>
+      <h4>South Coastal Flavors</h4>
+      <p>Chettinad & Malabar Spices</p>
+    </div>
+  </div>
+
+  <div class="feature-item">
+    <i class="fa-solid fa-utensils feature-icon"></i>
+    <div>
+      <h4>Royal Fine Dining</h4>
+      <p>Authentic Pan-Indian Menu</p>
+    </div>
+  </div>
+
+  <div class="feature-item">
+    <i class="fa-solid fa-wine-glass feature-icon"></i>
+    <div>
+      <h4>Artisanal Drinks</h4>
+      <p>Desi Fusion Cocktails</p>
+    </div>
+  </div>
+</div>
+</section>
+
+  <!-- About Section -->
+
+<section id="about" class="section-padding about-section">
+  <div class="container">
+    <div class="grid grid-2">
+      
+      <!-- 1. IMAGE BOX PEHLE (LEFT SIDE) -->
+      <div class="slides-container">
+        <div class="slide active">
+          <img src="/images/north thali.png" alt="North Indian" />
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80" alt="South Indian" />
+        </div>
+        <div class="slide">
+          <img src="/images/Gajar Ka Halwa.png" alt="Desserts" />
+        </div>
+        <div class="slide">
+          <img src="/images/briyani.png" alt="Desserts" />
+        </div>
+        <div class="slide">
+          <img src="/images/Idli.png" alt="South Indian" />
+        </div>
+
+        <!-- Dot Indicators -->
+        <div class="slider-dots" id="sliderDots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+
+      <!-- 2. TEXT BOX BAAD MEIN (RIGHT SIDE) -->
+      <div class="about-text">
+        <span class="sub-title">WELCOME TO VELVET TANDOOR LONDON </span>
+        <h2>Indian Heritage, European Elegance</h2>
+        <p>At Velvet Tandoor London, we celebrate the art of culinary fusion. We seamlessly blend the rich heritage of authentic North and South Indian regional specialties with the refined elegance of European fine dining. From smoky tandoori grills to vibrant coastal spices, each plate is crafted with bold, natural flavours.</p>
+        <div class="highlights">
+          <div class="h-item"><i class="fa-solid fa-pepper-hot"></i> Regional Spices</div>
+          <div class="h-item"><i class="fa-solid fa-wine-glass"></i> Fine Wines</div>
+          <div class="h-item"><i class="fa-solid fa-dog"></i> Dog Friendly</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- =========================================================
+     VELVET TANDOOR — PREMIUM MENU
+     ========================================================= -->
+
+<section id="menu" class="menu-section">
+
+    <div class="menu-container">
+
+        <!-- MENU INTRO -->
+        <div class="menu-header">
+
+            <span class="menu-eyebrow">
+                THE VELVET TANDOOR MENU
+            </span>
+
+            <h2>
+                A Journey Through India
+            </h2>
+
+            <div class="menu-title-line">
+                <span></span>
+                <i class="fa-solid fa-utensils"></i>
+                <span></span>
+            </div>
+
+            <p>
+                A refined collection of India's regional flavours,
+                crafted with heritage, precision and a contemporary touch.
+            </p>
+
+        </div>
+
+
+        <!-- =====================================================
+             CATEGORY TABS
+             ===================================================== -->
+
+        <div class="menu-tabs" role="tablist">
+
+            <button
+                class="menu-tab  "
+                data-category="starters"
+                type="button">
+                Starters
+            </button>
+
+            <button
+                class="menu-tab"
+                data-category="tandoor"
+                type="button">
+                Tandoor & Grills
+            </button>
+
+            <button
+                class="menu-tab"
+                data-category="north"
+                type="button">
+                North Indian
+            </button>
+
+            <button
+                class="menu-tab"
+                data-category="south"
+                type="button">
+                South Indian
+            </button>
+
+            <button
+                class="menu-tab"
+                data-category="desserts"
+                type="button">
+                Desserts
+            </button>
+
+            <button
+                class="menu-tab"
+                data-category="drinks"
+                type="button">
+                Beverages
+            </button>
+
+        </div>
+
+
+        <!-- =====================================================
+             MENU GRID
+             ===================================================== -->
+
+        <div
+            class="menu-grid"
+            id="menuGrid">
+        </div>
+
+
+        <!-- =====================================================
+             MENU FOOTER
+             ===================================================== -->
+
+        <div class="menu-footer">
+
+            <span class="menu-footer-line"></span>
+
+            <p>
+                Please inform our team of any allergies or dietary
+                requirements before ordering.
+            </p>
+
+            <span class="menu-footer-line"></span>
+
+        </div>
+
+    </div>
+
+</section>
+  <!-- Special Regional Spotlight: North to South India -->
+<section id="india-journey" class="section-padding journey-section">
+  <div class="container">
+    
+    <!-- Section Header -->
+   <section class="culinary-section">
+
+    <div class="culinary-container">
+
+        <!-- HEADER -->
+        <div class="culinary-header">
+
+            <span class="section-eyebrow">
+                A REGIONAL VOYAGE
+            </span> 
+            
+
+            <h2>
+                India: North to South Culinary Journey
+            </h2>
+
+            <p>
+                Experience iconic regional dishes, from the Himalayan
+                foothills to the coastal southern tip of India.
+            </p>
+
+        </div>
+
+
+        <!-- DISH CARDS -->
+        <div class="dish-grid">
+
+
+            <!-- NORTH INDIA -->
+            <article class="dish-card" data-card="north">
+
+                <div class="dish-image">
+
+                    <img
+                        src="/images/Amritsari Butter Chicken.png"
+                        alt="Amritsari Butter Chicken"
+                    >
+
+                    <div class="image-overlay"></div>
+
+                    <span class="region-badge">
+                        NORTH INDIA
+                    </span>
+
+                </div>
+
+
+                <div class="dish-content">
+
+                    <h3>
+                        Amritsari Butter Chicken
+                    </h3>
+
+                    <p class="dish-description">
+                        Charcoal-smoked chicken tandoori cooked in a
+                        rich, velvety tomato, cashew and fenugreek gravy.
+                    </p>
+
+
+                    <div class="flavour-tags">
+
+                        <span>Smoky</span>
+                        <span>Silken</span>
+                        <span>Rich</span>
+                        <span>Mild Spice</span>
+
+                    </div>
+
+
+                    <div class="dish-footer">
+
+                      <strong
+                           class="clickable-price"
+                           data-dish="Amritsari Butter Chicken"
+                           data-price="18.50">
+                           £18.50
+                      </strong>     
+
+                        <button
+                            class="story-btn"
+                            data-story="north">
+                            Discover Story
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- CENTRAL INDIA -->
+            <article class="dish-card" data-card="central">
+
+                <div class="dish-image">
+
+                    <img
+                        src="/images/dal baati churma.png"
+                        alt="Dal Baati Churma"
+                    >
+
+                    <div class="image-overlay"></div>
+
+                    <span class="region-badge">
+                        CENTRAL INDIA
+                    </span>
+
+                </div>
+
+
+                <div class="dish-content">
+
+                    <h3>
+                        Dal Baati Churma
+                    </h3>
+
+                    <p class="dish-description">
+                        Traditional baked wheat balls served with
+                        spiced five-lentil curry and sweet crushed
+                        wheat dessert.
+                    </p>
+
+
+                    <div class="flavour-tags">
+
+                        <span>Ghee Rich</span>
+                        <span>Earthy</span>
+                        <span>Rustic</span>
+                        <span>Traditional</span>
+
+                    </div>
+
+
+                    <div class="dish-footer">
+
+                        <strong class="clickable-price" data-dish="Dal Baati Churma"  data-price="16.00"> £16.00</strong>
+
+                        <button
+                            class="story-btn"
+                            data-story="central">
+                            Discover Story
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- GOA -->
+            <article class="dish-card" data-card="goa">
+
+                <div class="dish-image">
+
+                    <img
+                        src="/images/Goan Prawn Balchão.png"
+                        alt="Goan Prawn Balchão"
+                    >
+
+                    <div class="image-overlay"></div>
+
+                    <span class="region-badge">
+                        WEST COAST · GOA
+                    </span>
+
+                </div>
+
+
+                <div class="dish-content">
+
+                    <h3>
+                        Goan Prawn Balchão
+                    </h3>
+
+                    <p class="dish-description">
+                        Juicy king prawns cooked in a fiery, tangy
+                        coconut-vinegar sauce with dried chilli.
+                    </p>
+
+
+                    <div class="flavour-tags">
+
+                        <span>Fiery</span>
+                        <span>Tangy</span>
+                        <span>Coastal</span>
+                        <span>Aromatic</span>
+
+                    </div>
+
+
+                    <div class="dish-footer">
+
+                          <strong
+                             class="clickable-price"
+                            data-dish="Goan Prawn Balchão"
+                             data-price="21.00"> £21.00
+                          </strong>
+
+                        <button
+                            class="story-btn"
+                            data-story="goa">
+                            Discover Story
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- SOUTH INDIA -->
+            <article class="dish-card" data-card="south">
+
+                <div class="dish-image">
+
+                    <img
+                        src="/images/Kerala Coconut Fish Curry.png"
+                        alt="Kerala Coconut Fish Curry"
+                    >
+
+                    <div class="image-overlay"></div>
+
+                    <span class="region-badge">
+                        SOUTH INDIA · KERALA
+                    </span>
+
+                </div>
+
+
+                <div class="dish-content">
+
+                    <h3>
+                        Kerala Coconut Fish Curry
+                    </h3>
+
+                    <p class="dish-description">
+                        Fresh sea bass simmered in coconut milk,
+                        raw mango, mustard seeds and fresh curry leaves.
+                    </p>
+
+
+                    <div class="flavour-tags">
+
+                        <span>Aromatic</span>
+                        <span>Coconut</span>
+                        <span>Tangy</span>
+                        <span>Gently Spiced</span>
+
+                    </div>
+
+
+                    <div class="dish-footer">
+
+                        <strong class="clickable-price" data-dish="Kerala Coconut Fish Curry" data-price="22.50">£22.50</strong>
+
+                        <button
+                            class="story-btn"
+                            data-story="south">
+                            Discover Story
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= STORY MODAL ================= -->
+
+<div class="story-modal" id="storyModal">
+
+    <div class="story-overlay"></div>
+
+    <div class="story-box">
+
+        <button
+            class="modal-close"
+            id="modalClose"
+            aria-label="Close">
+            ×
+        </button>
+
+
+        <span
+            class="modal-region"
+            id="modalRegion">
+            NORTH INDIA
+        </span>
+
+        <h2 id="modalTitle">
+            Amritsari Butter Chicken
+        </h2>
+        <div class="modal-divider"></div>
+
+        <h4>
+            THE HERITAGE
+        </h4>
+
+        <p id="modalHistory">
+            A celebrated dish inspired by the rich culinary
+            traditions of Punjab.
+        </p>
+
+        <h4>
+            THE CRAFT
+        </h4>
+
+        <p id="modalCraft">
+            Charcoal-smoked chicken is folded into a rich tomato,
+            cashew and fenugreek gravy.
+        </p>
+
+        <h4>
+            SIGNATURE FLAVOURS
+        </h4>
+
+        <div
+            class="modal-flavours"
+            id="modalFlavours">
+        </div>
+
+        <div class="chef-note">
+
+            <span>
+                CHEF'S NOTE
+            </span>
+
+            <p id="modalChef">
+                Best enjoyed with garlic naan and fragrant
+                basmati rice.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+        <br>
+        <!-- =====================================================
+     BOOKING + PAYMENT MODAL
+===================================================== -->
+
+<div class="booking-payment-modal" id="bookingPaymentModal">
+
+    <div class="booking-payment-overlay" id="bookingPaymentOverlay"></div>
+
+    <div class="booking-payment-box">
+
+        <!-- CLOSE BUTTON -->
+        <button
+            type="button"
+            class="booking-modal-close"
+            id="bookingPaymentClose">
+            ×
+        </button>
+
+
+        <!-- HEADER -->
+        <div class="booking-payment-header">
+
+            <span class="sub-title">
+                VELVET TANDOOR
+            </span>
+
+            <h2>
+                Reserve Your Table
+            </h2>
+
+            <p>
+                Complete your reservation and secure your table.
+            </p>
+
+        </div>
+
+
+        <!-- SELECTED DISH -->
+        <div class="selected-dish-box">
+
+            <div>
+                <span class="selected-label">
+                    SELECTED DISH
+                </span>
+
+                <h3 id="selectedDishName">
+                    Amritsari Butter Chicken
+                </h3>
+            </div>
+
+            <strong id="selectedDishPrice">
+                £18.50
+            </strong>
+
+        </div>
+
+
+        <!-- BOOKING FORM -->
+        <form id="dishBookingPaymentForm">
+
+            <div class="booking-payment-grid">
+
+                <!-- NAME -->
+                <div class="payment-form-group">
+
+                    <label>
+                        <i class="fa-regular fa-user"></i>
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="paymentName"
+                        placeholder="Your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="payment-form-group">
+
+                    <label>
+                        <i class="fa-regular fa-envelope"></i>
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="paymentEmail"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PHONE -->
+                <div class="payment-form-group">
+
+                    <label>
+                        <i class="fa-solid fa-phone"></i>
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="paymentPhone"
+                        placeholder="+44 7123 456789"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- DATE -->
+                <div class="payment-form-group">
+
+                    <label>
+                        <i class="fa-regular fa-calendar"></i>
+                        Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="paymentDate"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- TIME -->
+                <div class="payment-form-group">
+
+                    <label>
+                        <i class="fa-regular fa-clock"></i>
+                        Time
+                    </label>
+
+                    <select
+                        id="paymentTime"
+                        required>
+
+                        <option value="">
+                            Select Time
+                        </option>
+
+                        <option>
+                            12:30 PM
+                        </option>
+
+                        <option>
+                            01:30 PM
+                        </option>
+
+                        <option>
+                            06:00 PM
+                        </option>
+
+                        <option>
+                            07:30 PM
+                        </option>
+
+                        <option>
+                            08:30 PM
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- GUESTS -->
+                <div class="payment-form-group">
+
+                    <label>
+                        <i class="fa-solid fa-user-group"></i>
+                        Guests
+                    </label>
+
+                    <select
+                        id="paymentGuests"
+                        required>
+
+                        <option value="2">
+                            2 Guests
+                        </option>
+
+                        <option value="4">
+                            4 Guests
+                        </option>
+
+                        <option value="6">
+                            6 Guests
+                        </option>
+
+                        <option value="8">
+                            8+ Guests
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- PAYMENT SECTION -->
+            <div class="payment-section">
+
+                <div class="payment-section-title">
+
+                    <span>
+                        <i class="fa-regular fa-credit-card"></i>
+                        Payment Method
+                    </span>
+
+                    <small>
+                        Secure Checkout
+                    </small>
+
+                </div>
+
+
+                <!-- PAYMENT OPTIONS -->
+                <div class="payment-methods">
+
+                    <!-- CARD -->
+                    <label class="payment-method active">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="card"
+                            checked
+                        >
+
+                        <div class="payment-method-content">
+
+                            <i class="fa-regular fa-credit-card"></i>
+
+                            <span>
+                                Card
+                            </span>
+
+                        </div>
+
+                    </label>
+
+
+                    <!-- PAYPAL -->
+                    <label class="payment-method">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="paypal"
+                        >
+
+                        <div class="payment-method-content">
+
+                            <i class="fa-brands fa-paypal"></i>
+
+                            <span>
+                                PayPal
+                            </span>
+
+                        </div>
+
+                    </label>
+
+
+                    <!-- APPLE PAY -->
+                    <label class="payment-method">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="applepay"
+                        >
+
+                        <div class="payment-method-content">
+
+                            <i class="fa-brands fa-apple"></i>
+
+                            <span>
+                                Apple Pay
+                            </span>
+
+                        </div>
+
+                    </label>
+
+                </div>
+
+
+                <!-- CARD DETAILS -->
+                <div
+                    class="card-payment-details"
+                    id="cardPaymentDetails">
+
+                    <div class="payment-form-group full-width">
+
+                        <label>
+                            Cardholder Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="cardName"
+                            placeholder="Name on card"
+                        >
+
+                    </div>
+
+
+                    <div class="payment-form-group full-width">
+
+                        <label>
+                            Card Number
+                        </label>
+
+                        <div class="card-number-wrapper">
+
+                            <i class="fa-regular fa-credit-card"></i>
+
+                            <input
+                                type="text"
+                                id="cardNumber"
+                                placeholder="1234 5678 9012 3456"
+                                maxlength="19"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card-small-fields">
+
+                        <div class="payment-form-group">
+
+                            <label>
+                                Expiry Date
+                            </label>
+
+                            <input
+                                type="text"
+                                id="cardExpiry"
+                                placeholder="MM/YY"
+                                maxlength="5"
+                            >
+
+                        </div>
+
+
+                        <div class="payment-form-group">
+
+                            <label>
+                                CVV
+                            </label>
+
+                            <input
+                                type="password"
+                                id="cardCVV"
+                                placeholder="•••"
+                                maxlength="4"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PAYPAL MESSAGE -->
+                <div
+                    class="external-payment-message"
+                    id="paypalMessage">
+
+                    <i class="fa-brands fa-paypal"></i>
+
+                    <p>
+                        You will be redirected to PayPal
+                        to complete your secure payment.
+                    </p>
+
+                </div>
+
+
+                <!-- APPLE PAY MESSAGE -->
+                <div
+                    class="external-payment-message"
+                    id="applePayMessage">
+
+                    <i class="fa-brands fa-apple"></i>
+
+                    <p>
+                        Apple Pay will be available on
+                        supported devices.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TOTAL -->
+            <div class="booking-total">
+
+                <div>
+
+                    <span>
+                        Reservation Amount
+                    </span>
+
+                    <small>
+                        Table reservation deposit
+                    </small>
+
+                </div>
+
+                <strong id="bookingTotal">
+                    £18.50
+                </strong>
+
+            </div>
+
+
+            <!-- CONFIRM -->
+            <button
+                type="submit"
+                class="btn btn-primary btn-block payment-submit-btn">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <span>
+                    Pay & Confirm Booking
+                </span>
+
+                <strong id="payButtonAmount">
+                    £18.50
+                </strong>
+
+            </button>
+
+
+            <p class="secure-payment-note">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                Your booking information is securely processed.
+
+            </p>
+
+        </form>
+
+
+        <!-- SUCCESS MESSAGE -->
+        <div
+            class="booking-success"
+            id="bookingSuccess">
+
+            <div class="success-icon">
+
+                <i class="fa-solid fa-check"></i>
+
+            </div>
+
+            <h2>
+                Booking Confirmed
+            </h2>
+
+            <p id="successMessage">
+                Your reservation has been successfully confirmed.
+            </p>
+
+            <div class="success-details">
+
+                <div>
+                    <span>Booking</span>
+                    <strong id="successDish">
+                        Amritsari Butter Chicken
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Date</span>
+                    <strong id="successDate">
+                        —
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Time</span>
+                    <strong id="successTime">
+                        —
+                    </strong>
+                </div>
+
+            </div>
+
+            <button
+                type="button"
+                class="btn btn-primary btn-block"
+                id="successClose">
+
+                Done
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+        
+  <!-- Reservation Section -->
+  <section id="reserve" class="section-padding reserve-section">
+    <div class="container">
+      <div class="reservation-card">
+        <div class="section-header text-center">
+          <span class="sub-title">Seamless Experience</span>
+          <h2>Reserve Your Table</h2>
+          <p>Book online instantly to secure your spot at Velvet Tandoor.</p>
+        </div>
+           <br>
+        <form id="bookingForm" class="booking-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label><i class="fa-regular fa-user"></i> Full Name</label>
+              <input type="text" id="resName" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label><i class="fa-regular fa-envelope"></i> Email Address</label>
+              <input type="email" id="resEmail" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label><i class="fa-solid fa-phone"></i> Phone Number</label>
+              <input type="tel" id="resPhone" placeholder="+44 7123 456789" required />
+            </div>
+            <div class="form-group">
+              <label><i class="fa-regular fa-calendar"></i> Date</label>
+              <input type="date" id="resDate" required />
+            </div>
+            <div class="form-group">
+              <label><i class="fa-regular fa-clock"></i> Time</label>
+              <select id="resTime" required>
+                <option value="">Select Time</option>
+                <option>12:30 PM</option>
+                <option>01:30 PM</option>
+                <option>06:00 PM</option>
+                <option>07:30 PM</option>
+                <option>08:30 PM</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label><i class="fa-solid fa-user-group"></i> Guests</label>
+              <select id="resGuests" required>
+                <option value="2">2 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="8">8+ Guests (Large Party)</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+<section id="gallery" class="section-padding gallery-section">
+  <div class="container text-center">
+    <div class="section-header">
+      <span class="sub-title">Visual Journey</span>
+      <h2>Our Gallery</h2>
+    </div>
+
+    <!-- Gallery Images Grid -->
+    <div class="gallery-grid">
+      <div class="gallery-card"><img src="/images/Exterior gate.png" alt="Exterior Gate" /></div>
+      <div class="gallery-card"><img src="/images/Reception.png" alt="Food Dish" /></div>
+      <div class="gallery-card"><img src="/images/Outdoor Dining.png" alt="Chef Preparing Food" /></div>
+      <div class="gallery-card"><img src="/images/North Indian Corner Main Dining Room.png" alt="North Indian Corner" /></div>
+      <div class="gallery-card"><img src="/images/South Indian Corner Main Dining Room.png" alt="South Indian Corner" /></div>
+      <div class="gallery-card"><img src="/images/Bar & Lounge.png" alt="Restaurant Interior" /></div>
+    </div>
+  </div>
+</section>
+
+  <!-- Location & Reviews Section -->
+<section id="location" class="location-section">
+  <div class="location-container">
+    
+    <!-- Top Heading & Info -->
+    <div class="location-header">
+      <h2>Location</h2>
+      <p>
+        Located in the heart of London's top tourist district, Velvet Tandoor Restaurant sits in Fitzrovia—just 5 minutes 
+        from Soho, Covent Garden, Marylebone, London City, and The British Museum. Surrounded by iconic 
+        attractions and vibrant city life, our venue offers the perfect spot to relax and enjoy exceptional modern European cuisine.
+      </p>
+    </div>
+
+    <!-- 2 Column Grid: Reviews & Map -->
+    <div class="location-grid">
+      
+      <div class="location-col">
+    <h3>What our customers say</h3>
+
+    <div class="review-card">
+
+        <div class="review-header">
+
+            <h4>Velvet Tandoor restaurant</h4>
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p class="review-count">
+                Based on <span id="reviewCount">967</span> reviews
+            </p>
+
+            <!-- ADD REVIEW BUTTON -->
+            <a
+                href="feedback.html"
+                class="btn-review"
+            >
+                <i class="fa-solid fa-star"></i>
+
+                Add Reviews
+
+                <span>
+                    Leave us a review!
+                </span>
+            </a>
+
+        </div>
+
+
+        <div class="review-body" id="latestReview">
+
+            <div class="user-info">
+
+                <div class="user-avatar">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div>
+
+                    <strong id="reviewUserName">
+                        simon novoa
+                    </strong>
+
+                    <div class="user-stars" id="reviewUserStars">
+                        ★★★★★
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p class="review-date"  id="reviewDate">
+
+                Posted on
+
+                <i class="fa-brands fa-google"></i>
+
+                1 day ago
+
+            </p>
+
+
+            <p class="review-text" id="reviewText">
+
+                Delighted with the service and excellent
+                attention; the food was delic...
+
+                <a href="#">
+                    Read more
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+</div>
+      <!-- Column 2: Google Map -->
+      <div class="location-col">
+        <h3>How to find us</h3>
+        
+        <div class="map-wrapper">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.5226162310175!2d-0.13833292337920152!3d51.520119809633845!2m3!1f0!0!0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761b2a1a8c081d%3A0x8e8336d39cbcf4bd!2sFitzrovia%2C%20London%2C%20UK!5e0!3m2!1sen!2suk!4v1700000000000!5m2!1sen!2suk" 
+            width="100%" 
+            height="350" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Private Hire & Contact -->
+  <section id="private" class="section-padding private-section">
+    <div class="container">
+      <div class="grid grid-2">
+        <div>
+          <span class="sub-title">Events & Gatherings</span>
+          <h2>Private Hire & Catering</h2>
+          <p>Planning a special event, corporate dinner, or private celebration? Velvet Tandoor offers customizable private hire packages tailored to your preferences in Fitzrovia.</p>
+          <br>
+          <!-- <a href="#contact" class="btn btn-secondary">Inquire Now</a> -->
+           <a href="inquiry.html" class="inquire-btn">
+           Inquire Now
+          </a>
+        </div>
+        <div id="contact" class="contact-card">
+          <h3>Get in Touch</h3>
+          <p><i class="fa-solid fa-location-dot"></i> Fitzrovia, London, United Kingdom</p>
+          <p><i class="fa-solid fa-envelope"></i> info@velvettandoor.co.uk</p>
+          <p><i class="fa-solid fa-phone"></i> +44 (0)20 7946 0912</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      <p>&copy; 2026 Velvet Tandoor. All Rights Reserved. Modern European & Indian Cuisine London.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div class="modal" id="cartModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Your Order / Takeaway Selection</h3>
+        <button class="close-btn" id="closeCart">&times;</button>
+      </div>
+      <div class="modal-body" id="cartItems">
+        <p>Your cart is empty.</p>
+      </div>
+      <div class="modal-footer">
+        <div class="cart-total">Total: <span id="cartTotal">£0.00</span></div>
+        <button class="btn btn-primary" id="checkoutBtn">
+         Checkout
+        </button>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="appscript.js"></script>
+</body>
+</html>

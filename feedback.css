@@ -1,0 +1,985 @@
+/* =====================================================
+   VELVET TANDOOR
+   PREMIUM FEEDBACK PAGE
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --black: #101010;
+    --black-soft: #151515;
+    --card: #1d1d1d;
+
+    --gold: #d4a15b;
+    --gold-light: #e4bd7d;
+
+    --white: #f5f5f5;
+    --text: #dddddd;
+    --muted: #8f8f8f;
+
+    --border: #353535;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(212, 161, 91, 0.05),
+            transparent 30%
+        ),
+        var(--black);
+
+    color: var(--white);
+
+    font-family: "DM Sans", sans-serif;
+
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.feedback-header {
+
+    height: 82px;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid #292929;
+
+    background: rgba(16, 16, 16, 0.96);
+
+    position: relative;
+
+    z-index: 10;
+}
+
+
+/* BRAND */
+
+.brand {
+
+    text-decoration: none;
+
+    display: flex;
+
+    flex-direction: column;
+
+    line-height: 1;
+
+    letter-spacing: 4px;
+}
+
+.brand span {
+
+    color: var(--white);
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+.brand strong {
+
+    color: var(--gold);
+
+    font-size: 18px;
+
+    letter-spacing: 3px;
+
+    margin-top: 5px;
+}
+
+
+/* BACK BUTTON */
+
+.back-home {
+
+    text-decoration: none;
+
+    color: var(--white);
+
+    border: 1px solid #414141;
+
+    padding: 11px 20px;
+
+    border-radius: 4px;
+
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+.back-home:hover {
+
+    color: #111;
+
+    background: var(--gold);
+
+    border-color: var(--gold);
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.feedback-page {
+
+    padding: 85px 5% 100px;
+}
+
+
+.feedback-wrapper {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 0.85fr 1.15fr;
+
+    gap: 85px;
+
+    align-items: center;
+}
+
+
+/* =====================================================
+   LEFT CONTENT
+===================================================== */
+
+.feedback-intro {
+
+    padding: 20px 0;
+}
+
+
+.eyebrow {
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 22px;
+}
+
+
+.feedback-intro h1 {
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(48px, 5vw, 70px);
+
+    font-weight: 500;
+
+    line-height: 1.05;
+
+    margin-bottom: 30px;
+}
+
+
+.feedback-intro h1 span {
+
+    display: block;
+
+    color: var(--gold);
+}
+
+
+.intro-description {
+
+    color: #b7b7b7;
+
+    max-width: 490px;
+
+    font-size: 16px;
+
+    line-height: 1.85;
+}
+
+
+/* GOLD LINE */
+
+.gold-line {
+
+    width: 75px;
+
+    height: 2px;
+
+    background: var(--gold);
+
+    margin: 35px 0;
+}
+
+
+/* QUOTE */
+
+blockquote {
+
+    color: #d0d0d0;
+
+    max-width: 500px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 21px;
+
+    line-height: 1.65;
+
+    font-style: italic;
+
+    border-left: 2px solid var(--gold);
+
+    padding-left: 22px;
+}
+
+
+/* RESTAURANT NOTE */
+
+.restaurant-note {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 45px;
+}
+
+
+.note-icon {
+
+    width: 45px;
+
+    height: 45px;
+
+    border: 1px solid #484848;
+
+    border-radius: 50%;
+
+    color: var(--gold);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 18px;
+}
+
+
+.restaurant-note strong {
+
+    display: block;
+
+    font-size: 14px;
+
+    margin-bottom: 5px;
+}
+
+
+.restaurant-note p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    max-width: 330px;
+}
+
+
+/* =====================================================
+   FORM CARD
+===================================================== */
+
+.feedback-card {
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.025),
+            rgba(255,255,255,0.005)
+        ),
+
+        var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    padding: 45px;
+
+    box-shadow:
+
+        0 30px 80px rgba(0,0,0,0.35),
+
+        inset 0 1px 0 rgba(255,255,255,0.02);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* GOLD TOP LINE */
+
+.feedback-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            var(--gold),
+            transparent
+        );
+}
+
+
+/* FORM HEADING */
+
+.form-eyebrow {
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    margin-bottom: 12px;
+}
+
+
+.form-heading h2 {
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 34px;
+
+    font-weight: 500;
+
+    margin-bottom: 8px;
+}
+
+
+.form-heading > p:last-child {
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    margin-bottom: 32px;
+}
+
+
+/* =====================================================
+   FORM ELEMENTS
+===================================================== */
+
+.form-group {
+
+    margin-bottom: 23px;
+
+    position: relative;
+}
+
+
+.form-group > label {
+
+    display: block;
+
+    color: #ededed;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 9px;
+}
+
+
+.form-group > label span {
+
+    color: var(--gold);
+}
+
+
+.form-group > label small {
+
+    color: #777;
+
+    font-weight: 400;
+
+    margin-left: 4px;
+}
+
+
+/* INPUTS */
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+
+    width: 100%;
+
+    background: #141414;
+
+    color: var(--white);
+
+    border: 1px solid #393939;
+
+    border-radius: 5px;
+
+    padding: 14px 15px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    transition: all 0.3s ease;
+}
+
+
+.form-group textarea {
+
+    resize: vertical;
+
+    min-height: 135px;
+}
+
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+
+    color: #686868;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus {
+
+    border-color: var(--gold);
+
+    box-shadow:
+
+        0 0 0 2px rgba(212,161,91,0.07);
+}
+
+
+/* =====================================================
+   STAR RATING
+===================================================== */
+
+.star-rating {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    margin-top: 3px;
+}
+
+
+.star-rating button {
+
+    border: none;
+
+    background: transparent;
+
+    color: #555;
+
+    font-size: 35px;
+
+    line-height: 1;
+
+    padding: 0;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.star-rating button:hover {
+
+    color: var(--gold);
+
+    transform: scale(1.12);
+}
+
+
+.star-rating button.active {
+
+    color: #e8a13c;
+
+    text-shadow:
+        0 0 12px rgba(212,161,91,0.18);
+}
+
+
+.rating-label {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    margin-top: 7px;
+}
+
+
+/* =====================================================
+   CHARACTER COUNT
+===================================================== */
+
+.character-count {
+
+    position: absolute;
+
+    right: 10px;
+
+    bottom: 10px;
+
+    color: #666;
+
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   RECOMMENDATION
+===================================================== */
+
+.recommend-options {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+.recommend-option {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    border: 1px solid #383838;
+
+    background: #151515;
+
+    padding: 10px 13px;
+
+    border-radius: 4px;
+
+    cursor: pointer;
+
+    color: #aaa;
+
+    font-size: 12px;
+
+    transition: 0.3s;
+}
+
+
+.recommend-option:hover {
+
+    border-color: var(--gold);
+
+    color: var(--white);
+}
+
+
+.recommend-option input {
+
+    accent-color: var(--gold);
+
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   SUBMIT BUTTON
+===================================================== */
+
+.submit-feedback {
+
+    width: 100%;
+
+    border: none;
+
+    background: var(--gold);
+
+    color: #111;
+
+    padding: 17px 20px;
+
+    border-radius: 4px;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.6px;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    transition: all 0.3s ease;
+}
+
+
+.submit-feedback span {
+
+    font-size: 19px;
+
+    line-height: 0;
+}
+
+
+.submit-feedback:hover {
+
+    background: var(--gold-light);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+
+        0 10px 30px rgba(212,161,91,0.15);
+}
+
+
+.submit-feedback:active {
+
+    transform: translateY(0);
+}
+
+
+.privacy-note {
+
+    color: #666;
+
+    font-size: 11px;
+
+    text-align: center;
+
+    line-height: 1.6;
+
+    margin-top: 15px;
+}
+
+
+/* =====================================================
+   SUCCESS STATE
+===================================================== */
+
+.feedback-success {
+
+    display: none;
+
+    text-align: center;
+
+    padding: 45px 15px 25px;
+}
+
+
+.success-circle {
+
+    width: 72px;
+
+    height: 72px;
+
+    margin: 0 auto 22px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: rgba(212,161,91,0.12);
+
+    border: 1px solid var(--gold);
+
+    color: var(--gold);
+
+    font-size: 32px;
+}
+
+
+.success-eyebrow {
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    letter-spacing: 2.5px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+
+.feedback-success h2 {
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 38px;
+
+    font-weight: 500;
+
+    margin-bottom: 12px;
+}
+
+
+.feedback-success > p:not(.success-eyebrow) {
+
+    color: var(--muted);
+
+    max-width: 400px;
+
+    margin: auto;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* RETURN BUTTON */
+
+.return-btn {
+
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 13px 25px;
+
+    background: var(--gold);
+
+    color: #111;
+
+    text-decoration: none;
+
+    border-radius: 4px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+
+    transition: 0.3s;
+}
+
+
+.return-btn:hover {
+
+    background: var(--gold-light);
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.feedback-footer {
+
+    border-top: 1px solid #292929;
+
+    padding: 25px 5%;
+
+    text-align: center;
+
+    color: #666;
+
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 950px) {
+
+    .feedback-wrapper {
+
+        grid-template-columns: 1fr;
+
+        max-width: 700px;
+
+        gap: 50px;
+    }
+
+    .feedback-intro {
+
+        text-align: center;
+    }
+
+    .intro-description {
+
+        margin: auto;
+    }
+
+    .gold-line {
+
+        margin: 30px auto;
+    }
+
+    blockquote {
+
+        text-align: left;
+
+        margin: auto;
+    }
+
+    .restaurant-note {
+
+        justify-content: center;
+
+        text-align: left;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .feedback-header {
+
+        height: 72px;
+
+        padding: 0 20px;
+    }
+
+    .brand span {
+
+        font-size: 11px;
+    }
+
+    .brand strong {
+
+        font-size: 15px;
+    }
+
+    .back-home {
+
+        font-size: 11px;
+
+        padding: 9px 12px;
+    }
+
+    .feedback-page {
+
+        padding: 55px 20px 70px;
+    }
+
+    .feedback-intro h1 {
+
+        font-size: 46px;
+    }
+
+    .intro-description {
+
+        font-size: 14px;
+    }
+
+    blockquote {
+
+        font-size: 18px;
+    }
+
+    .feedback-card {
+
+        padding: 28px 20px;
+    }
+
+    .form-heading h2 {
+
+        font-size: 28px;
+    }
+
+    .star-rating button {
+
+        font-size: 31px;
+    }
+
+    .recommend-options {
+
+        flex-direction: column;
+    }
+
+    .recommend-option {
+
+        width: 100%;
+    }
+}

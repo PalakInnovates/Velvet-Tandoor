@@ -1,0 +1,14 @@
+
+#!/bin/sh
+
+echo "Running Gitleaks security scan before push..."
+
+gitleaks git . --redact
+
+if [ $? -ne 0 ]; then
+    echo "❌ Security issue detected! Push blocked."
+    exit 1
+fi
+
+echo "✅ Security scan passed. Push allowed."
+exit 0
